@@ -1,1 +1,31 @@
-# ds-evaluation-metrics
+# Evaluation Metrics for Regression and Classification
+
+
+In this tutorial, we practice evaluation metrics using Python's scikit-learn. But also, you will gain a deep understanding of them by implementing some of the by yourself.
+
+## Task
+
+Please work together as **Pair-Programmers** through all the notebooks in this particular order:
+
+1. [Confusion Matrix](1_Confusion_Matrix.ipynb)
+2. [Classification Metrics](2_Classification_Metrics.ipynb)
+3. [Regression Metrics](3_Regression_Metrics.ipynb)
+
+## Objectives
+
+At the end of the notebooks you should:
+* know how to use scikit-learns confusion matrix, classification report and accuracy score.
+* have a better understanding of different classification metrics (precision, recall, f1-score,...).
+* have a better understanding of different regression metrics (MAE, MSE, R-squared).
+
+## Environment
+
+Please create a new environment using the requirements file. 
+
+```Bash
+pyenv local 3.8.5
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
