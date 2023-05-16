@@ -23,7 +23,7 @@ At the end of the notebooks you should:
 Please create a new environment using the requirements file. 
 
 ```Bash
-pyenv local 3.9.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
