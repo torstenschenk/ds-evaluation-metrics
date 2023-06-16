@@ -29,5 +29,9 @@ source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
+The data used in this notebook ist saved in a `.zip` file. To unzip copy the block below into your terminal:
+```Bash
+unzip data.zip
+```
 
 *Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
