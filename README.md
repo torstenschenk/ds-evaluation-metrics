@@ -45,6 +45,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
    For `PowerShell` CLI :
 
     ```PowerShell
+    pyenv local 3.11.3
     python -m venv .venv
     .venv\Scripts\Activate.ps1
     pip install --upgrade pip
@@ -53,6 +54,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 
     For `Git-Bash` CLI :
     ```
+    pyenv local 3.11.3
     python -m venv .venv
     source .venv/Scripts/activate
     pip install --upgrade pip
