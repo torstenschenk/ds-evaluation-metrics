@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-evaluation-metrics/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-evaluation-metrics/actions/workflows/workflow-02.yml)
+
 # Evaluation Metrics for Regression and Classification
 
 
